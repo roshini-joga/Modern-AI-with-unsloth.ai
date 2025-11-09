@@ -3,19 +3,6 @@
 # LLM Fine-Tuning & Reward Modeling Assignment using Unsloth
 ---
 
-##  Contents
-
-This repository contains Colab notebooks and demonstration videos for the following tasks using the **Unsloth AI** library:
-
-- A) Fine-tuning various open-weight LLMs on unique use cases  
-- B) Continued Pretraining (Language Learning)  
-- C) Chat Templates for multiple tasks  
-- D) Reward Modeling using ORPO & DPO  
-- E) Continued Fine-Tuning from Custom Checkpoints  
-- F) Mental Health Chatbot using Phi-3  
-- G) Ollama Export + Inference  
----
-
 ##  A) Fine-Tuning LLMs on Unique Use Cases
 
 | Model Used       | Use Case            | Colab Notebook | Video Link |
@@ -27,9 +14,14 @@ This repository contains Colab notebooks and demonstration videos for the follow
 
 > *Note: Each notebook uses LoRA + Unsloth-based fine-tuning and logs loss, metrics, and inference validation.*
 
----
 
-##  B) Continued Pretraining
+##  Colab 4: Reward Modeling - DPO & ORPO
+| DPO (Direct Preference),ORPO (Optimal Reward)| 
+| [Colab](https://colab.research.google.com/drive/1Au1iYaK3KwRzLphHnGqMJCMge-1q9pkW#scrollTo=CuIoybYmAiJE) |
+| [Video](https://youtu.be/NRgc-1aY_-8)|
+
+
+##  Colab 5: Continued Pretraining
 
 -  **Task:** Make LLM learn a new language  
 -  **Language Used:** [Telugu]  
@@ -43,11 +35,6 @@ This repository contains Colab notebooks and demonstration videos for the follow
 Conversational Chatbot,Classification via Templates,Extended Context (TinyLlama),Multi-Dataset Single Training   
 | [Colab](https://colab.research.google.com/drive/1eHOZ3Cj1iPUanWyjcrl7m0LId4OB5UT9#scrollTo=W4mkSncb4ffZ) |   
 | [Video](https://youtu.be/B0UrCdBFXcc) |
-
-##  D) Reward Modeling - DPO & ORPO
-| DPO (Direct Preference),ORPO (Optimal Reward)| 
-| [Colab](https://colab.research.google.com/drive/1Au1iYaK3KwRzLphHnGqMJCMge-1q9pkW#scrollTo=CuIoybYmAiJE) |
-| [Video](https://youtu.be/NRgc-1aY_-8)|
 
 ---
 
